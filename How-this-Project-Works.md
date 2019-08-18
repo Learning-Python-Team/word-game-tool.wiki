@@ -7,8 +7,9 @@ At the start of each phase, an admin will create a new branch for the developmen
 Under the Projects tab, a series of tasks will be added to the `To Do` section. To pick one up, simply move it to the `In Progress` column (click and drag).
   - If you complete the task and your pull request is approved, please move it over to the `Done` column. 
   - If for whatever reason you aren't able to complete it, please move it back to the `To Do` column so another may pick it up.  
+
 Feel free to discuss any of the tasks amongst yourselves and work on it together, it's OK to get stuck - just ask and someone will be able to help you.  
-This is a collaborative project, so we do not expect you to complete whole tasks by yourself nor should you exclude anyone who would like to help.
+Finally, this is a **_collaborative_** project. We do not expect you to complete whole tasks by yourself, nor should you exclude anyone who would like to help with a task.
 
 ## How to Contribute
 Please ensure you checkout to the `dev` branch of the current phase and complete your work on that branch.
