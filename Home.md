@@ -1,5 +1,3 @@
-# Word Game Tool, Copyright 2019
-
 ## Welcome to the Word Game Tool!
 This is a basic tool to help players of word games, based around Scrabble, find the score of their words and assist them selecting the optimal word.
 
