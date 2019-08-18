@@ -88,4 +88,4 @@ All code, comments, or any content submitted on Git Hub for the Word-Game tool i
 
 All likenesses in name, image, or otherwise are solely unintentional and coincidental.
 
-## Updated August 2019
+##### Updated August 2019
