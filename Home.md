@@ -5,4 +5,4 @@ This is a basic tool to help players of word games, based around Scrabble, find 
 
 The main purpose of this project is for novice python and git users to gain experience in building projects as a team and contributing to open source projects on github.
 
-Credit for this project idea goes to JiggsUK, John Steinhable, alexanderklarge, and Loran425.
+Credit for this project idea goes to [JiggsUK](https://github.com/JiggsUK) with assistance from [John Steinhable](https://github.com/webdotorg), [alexanderklarge](https://github.com/alexanderklarge), and [Loran425](https://github.com/Loran425).
