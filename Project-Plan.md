@@ -9,6 +9,7 @@ The user enters their word and it calculates the base score in scrabble based on
 
 
 ## Planned Future Stages
+These stages will be released for active development once the previous phase is complete.
 ### Phase 2: Score Compare 
 The user gives 2 words and the program indicates which is the better scorer based on the letter values only.
 
