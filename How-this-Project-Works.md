@@ -2,7 +2,9 @@ At the start of each phase (as outlined in the [Project Plan](https://github.com
 
 This plan is open to discussion and is not the definitive plan, more a rough guide.
 
-## How to Participate
+## How to Contribute
+At the start of each phase, an admin will create a new branch for the development work. Please checkout to this branch to contribute.
+
 1. Fork the repo - this will create a copy in your own github account
 2. From your own forked version, clone it to your preferred IDE. You may find this easier if you use an IDE that supports remote repositories.
 3. Make your edits and commit them to your own forked version.
