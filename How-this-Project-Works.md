@@ -8,6 +8,8 @@ This plan is open to discussion and is not the definitive plan, more a rough gui
 3. Make your edits and commit them to your own forked version.
 4. Make a pull request to merge your forked branch to the same branch in the team repo. 
 
+**Note:** Please ensure you submit a pull request to the correct branch. Do not submit pull requests for the `master`. Pull requests to the `master` will not be approved to maintain the project integrity.
+
 **PyCharm tip:** To create a pull request directly from PyCharm - go to VCS > Git > Create Pull Request. 
 
 Base Fork = the branch you want to send your changes to  
